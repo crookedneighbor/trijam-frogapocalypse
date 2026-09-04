@@ -62,7 +62,7 @@ position = Vector2(160, 90)
 
 [node name="Parallax2D6" type="Parallax2D" parent="ParallaxForeground" unique_id=2005149667]
 scroll_scale = Vector2(1.2, 0)
-repeat_size = Vector2(384, 0)
+repeat_size = Vector2(1152, 0)
 repeat_times = 3
 
 [node name="Sprite2D" type="Sprite2D" parent="ParallaxForeground/Parallax2D6" unique_id=1302772972]
