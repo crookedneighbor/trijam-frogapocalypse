@@ -1,9 +1,13 @@
 extends CharacterBody2D
 
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
+@onready var sprite: Sprite2D = $Sprite2D
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
 
+var current_animation := "idle"
+var last_direction := 1.0
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -18,8 +22,19 @@ func _physics_process(delta: float) -> void:
 	# As good practice, you should replace UI actions with custom gameplay actions.
 	var direction := Input.get_axis("ui_left", "ui_right")
 	if direction:
+		last_direction = direction
+		update_animation("move")
 		velocity.x = direction * SPEED
 	else:
+		update_animation("idle")
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 
 	move_and_slide()
+
+func update_animation(anim_name: String) -> bool:
+	sprite.flip_h = last_direction == -1.0
+	if anim_name == current_animation:
+		return false
+	current_animation = anim_name
+	animation_player.play(anim_name)
+	return true
