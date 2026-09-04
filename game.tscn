@@ -5,19 +5,15 @@
 [ext_resource type="Texture2D" uid="uid://b6bl2nm37onxp" path="res://assets/background/4.png" id="3_eow3j"]
 [ext_resource type="Texture2D" uid="uid://ddlrcd1wged1a" path="res://assets/background/3.png" id="4_j5wjh"]
 [ext_resource type="Texture2D" uid="uid://cbrqs0ke6752a" path="res://assets/background/2.png" id="5_vef74"]
+[ext_resource type="PackedScene" uid="uid://bovesofegqkps" path="res://player/player.tscn" id="6_eow3j"]
 [ext_resource type="Texture2D" uid="uid://cgpc8ggykyshu" path="res://assets/background/1.png" id="6_hve3p"]
-[ext_resource type="Script" uid="uid://b2gme6eb416mk" path="res://character_body_2d.gd" id="6_j5wjh"]
-[ext_resource type="Texture2D" uid="uid://dkuetorkuki46" path="res://assets/frogger/frogger_idle.png" id="7_j5wjh"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_yuy2b"]
-size = Vector2(38, 32)
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_yuy2b"]
 
 [node name="Game" type="Node2D" unique_id=861868038]
 
 [node name="ParallaxBackground" type="Node2D" parent="." unique_id=1942148367]
-position = Vector2(192, 108)
+position = Vector2(160, 90)
 
 [node name="Parallax2D" type="Parallax2D" parent="ParallaxBackground" unique_id=1374147672]
 scroll_scale = Vector2(0.1, 0)
@@ -59,26 +55,10 @@ repeat_times = 3
 [node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/Parallax2D5" unique_id=1930631894]
 texture = ExtResource("5_vef74")
 
-[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1913140232]
-collision_mask = 2
-script = ExtResource("6_j5wjh")
-
-[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=649798663]
-limit_bottom = 100
-position_smoothing_enabled = true
-
-[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1561421103]
-position = Vector2(2.2737368e-13, 2.2737368e-13)
-scale = Vector2(0.515625, 0.515625)
-texture = ExtResource("7_j5wjh")
-hframes = 5
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=573245370]
-position = Vector2(0, 17)
-shape = SubResource("RectangleShape2D_yuy2b")
+[node name="Player" parent="." unique_id=1409754100 instance=ExtResource("6_eow3j")]
 
 [node name="ParallaxForeground" type="Node2D" parent="." unique_id=174876151]
-position = Vector2(192, 108)
+position = Vector2(160, 90)
 
 [node name="Parallax2D6" type="Parallax2D" parent="ParallaxForeground" unique_id=2005149667]
 scroll_scale = Vector2(1.2, 0)
