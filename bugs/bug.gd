@@ -16,6 +16,8 @@ func _ready() -> void:
 
 	if eaten_area:
 		eaten_area.eaten.connect(consume)
+	
+	GameManager.register_bug(self)
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.

@@ -9,6 +9,9 @@ const JUMP_VELOCITY = -400.0
 var current_animation := "idle"
 var last_direction := 1.0
 
+func _ready() -> void:
+	GameManager.register_player(self)
+
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	if not is_on_floor():

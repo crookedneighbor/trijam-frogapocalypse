@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://cbrqs0ke6752a" path="res://assets/background/2.png" id="5_vef74"]
 [ext_resource type="PackedScene" uid="uid://bovesofegqkps" path="res://player/player.tscn" id="6_eow3j"]
 [ext_resource type="Texture2D" uid="uid://cgpc8ggykyshu" path="res://assets/background/1.png" id="6_hve3p"]
+[ext_resource type="PackedScene" uid="uid://cvy107do3svxq" path="res://bugs/bug_spawner.tscn" id="7_j5wjh"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_yuy2b"]
 
@@ -57,6 +58,8 @@ texture = ExtResource("5_vef74")
 
 [node name="Player" parent="." unique_id=1409754100 instance=ExtResource("6_eow3j")]
 
+[node name="BugSpawner" parent="." unique_id=532381487 instance=ExtResource("7_j5wjh")]
+
 [node name="ParallaxForeground" type="Node2D" parent="." unique_id=174876151]
 position = Vector2(160, 90)
 
@@ -71,6 +74,7 @@ texture = ExtResource("6_hve3p")
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1824854387]
 position = Vector2(0, 72)
 collision_layer = 2
+collision_mask = 5
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1855430068]
 shape = SubResource("WorldBoundaryShape2D_yuy2b")
