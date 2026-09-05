@@ -13,8 +13,6 @@ metadata/_custom_type_script = "uid://dvmvvg83bxw3o"
 
 [node name="BugSprite" parent="." unique_id=683026515 instance=ExtResource("2_25i1c")]
 position = Vector2(0, -16)
-centered = false
-offset = Vector2(-16, -16)
 flip_h = true
 
 [node name="CollisionShape" type="CollisionShape2D" parent="." unique_id=701574994]
