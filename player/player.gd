@@ -16,17 +16,18 @@ func _ready() -> void:
 	GameManager.register_player(self)
 
 func _physics_process(delta: float) -> void:
+	handle_gravity(delta)
 	handle_input(delta)
 	handle_movement()
 	handle_animations()
 
 	move_and_slide()
 
-func handle_input(delta: float) -> void:
-	# Add the gravity.
+func handle_gravity(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta
-		
+
+func handle_input(delta: float) -> void:
 	# Handle jump.
 	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
 		velocity.y = JUMP_VELOCITY
