@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://b27uqm3qc7q41"]
+
+[node name="BugEatenArea" type="Area2D" unique_id=972333873]
+collision_layer = 8

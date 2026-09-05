@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://knrhp5d0j4n"]
+
+[ext_resource type="Texture2D" uid="uid://dthwqq1v1qbxq" path="res://assets/bugs/bugs.png" id="1_2n2x4"]
+
+[node name="BugSprite" type="Sprite2D" unique_id=683026515]
+texture = ExtResource("1_2n2x4")
+hframes = 9
+vframes = 12
