@@ -1,6 +1,6 @@
 class_name BugSpawner extends Node2D
 
-const WORM = preload("uid://b1y3qc7uxkrnv")
+const WORM = preload("uid://bpmlil3qivp1r")
 
 const MAX_BUGS_ON_SCREEN = 10
 

@@ -1,4 +1,3 @@
-@tool
 class_name Bug extends CharacterBody2D
 
 @export var kind: String
