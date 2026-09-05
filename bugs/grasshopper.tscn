@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://ckmem5e47jrql"]
+
+[ext_resource type="PackedScene" uid="uid://b1y3qc7uxkrnv" path="res://bugs/bug.tscn" id="1_t0lj4"]
+
+[node name="Grasshopper" unique_id=364865907 instance=ExtResource("1_t0lj4")]
