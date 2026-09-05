@@ -58,6 +58,7 @@ metadata/_custom_type_script = "uid://dvmvvg83bxw3o"
 
 [node name="BugSprite" parent="." unique_id=683026515 instance=ExtResource("2_25i1c")]
 position = Vector2(0, -16)
+flip_h = true
 frame = 45
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=928416322]
