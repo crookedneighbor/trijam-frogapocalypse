@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bovesofegqkps"]
 
-[ext_resource type="Script" uid="uid://b2gme6eb416mk" path="res://character_body_2d.gd" id="1_rkbax"]
+[ext_resource type="Script" uid="uid://b2gme6eb416mk" path="res://player/player.gd" id="1_rkbax"]
 [ext_resource type="Texture2D" uid="uid://dkuetorkuki46" path="res://assets/frogger/frogger_idle.png" id="2_g1dw6"]
 [ext_resource type="Texture2D" uid="uid://d2myomsk61xxl" path="res://assets/frogger/frogger_move.png" id="3_g1dw6"]
 
