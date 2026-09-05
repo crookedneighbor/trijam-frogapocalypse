@@ -1,4 +1,9 @@
 [gd_scene format=3 uid="uid://b27uqm3qc7q41"]
 
+[ext_resource type="Script" uid="uid://djiebs3qfivq" path="res://bugs/bug_eaten_area.gd" id="1_kyfbi"]
+
 [node name="BugEatenArea" type="Area2D" unique_id=972333873]
 collision_layer = 8
+script = ExtResource("1_kyfbi")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
