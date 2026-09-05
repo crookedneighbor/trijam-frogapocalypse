@@ -8,5 +8,5 @@ func register_player(_player: Player) -> void:
 func register_bug(_bug: Bug) -> void:
 	if not player:
 		return
-
-	_bug.global_position.x = player.global_position.x + get_viewport().size.x + 10
+	
+	_bug.global_position.x = player.global_position.x + get_viewport().content_scale_size.x + 10
