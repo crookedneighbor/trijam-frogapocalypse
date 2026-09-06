@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://cvy107do3svxq" path="res://bugs/bug_spawner.tscn" id="7_j5wjh"]
 [ext_resource type="PackedScene" uid="uid://bgiioj5ihr7uo" path="res://level/collision_wall.tscn" id="10_hve3p"]
 [ext_resource type="PackedScene" uid="uid://dpwla08bv0qtu" path="res://level/countdown.tscn" id="11_agxqc"]
+[ext_resource type="AudioStream" uid="uid://dt6sv771yfpmw" path="res://assets/music/afrogalypse song.mp3" id="12_a43n5"]
 
 [node name="Game" type="Node2D" unique_id=861868038]
 script = ExtResource("1_vef74")
@@ -80,3 +81,7 @@ texture = ExtResource("6_hve3p")
 position = Vector2(-19, 0)
 
 [node name="Countdown" parent="." unique_id=1657283148 instance=ExtResource("11_agxqc")]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1718776037]
+stream = ExtResource("12_a43n5")
+autoplay = true
