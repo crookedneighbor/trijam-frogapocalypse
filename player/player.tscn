@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://d2myomsk61xxl" path="res://assets/frogger/frogger_move.png" id="3_g1dw6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yuy2b"]
-size = Vector2(72, 8)
+size = Vector2(72, 42)
 
 [sub_resource type="Animation" id="Animation_rkbax"]
 length = 0.001
@@ -145,7 +145,7 @@ offset = Vector2(0, -26)
 hframes = 5
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=142385817]
-position = Vector2(-6, 4)
+position = Vector2(-6, -13)
 shape = SubResource("RectangleShape2D_yuy2b")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=57933082]
