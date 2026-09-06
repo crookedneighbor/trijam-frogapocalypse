@@ -138,10 +138,6 @@ _data = {
 collision_mask = 2
 script = ExtResource("1_rkbax")
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1113600672]
-limit_bottom = 100
-position_smoothing_enabled = true
-
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1695131353]
 position = Vector2(2.2737368e-13, -29.999998)
 texture = ExtResource("2_g1dw6")

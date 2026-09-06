@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b2k7oalfy3ats"]
 
 [ext_resource type="Texture2D" uid="uid://dxpi3y777fwmu" path="res://assets/background/6.png" id="1_80nbo"]
+[ext_resource type="Script" uid="uid://c1hpaeicu7et6" path="res://game.gd" id="1_vef74"]
 [ext_resource type="Texture2D" uid="uid://ciktr4bpbegcq" path="res://assets/background/5.png" id="2_ryrav"]
 [ext_resource type="Texture2D" uid="uid://b6bl2nm37onxp" path="res://assets/background/4.png" id="3_eow3j"]
 [ext_resource type="Texture2D" uid="uid://ddlrcd1wged1a" path="res://assets/background/3.png" id="4_j5wjh"]
@@ -8,10 +9,10 @@
 [ext_resource type="PackedScene" uid="uid://bovesofegqkps" path="res://player/player.tscn" id="6_eow3j"]
 [ext_resource type="Texture2D" uid="uid://cgpc8ggykyshu" path="res://assets/background/1.png" id="6_hve3p"]
 [ext_resource type="PackedScene" uid="uid://cvy107do3svxq" path="res://bugs/bug_spawner.tscn" id="7_j5wjh"]
-
-[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_yuy2b"]
+[ext_resource type="PackedScene" uid="uid://bgiioj5ihr7uo" path="res://level/collision_wall.tscn" id="10_hve3p"]
 
 [node name="Game" type="Node2D" unique_id=861868038]
+script = ExtResource("1_vef74")
 
 [node name="ParallaxBackground" type="Node2D" parent="." unique_id=1942148367]
 position = Vector2(160, 90)
@@ -71,10 +72,7 @@ repeat_times = 3
 [node name="Sprite2D" type="Sprite2D" parent="ParallaxForeground/Parallax2D6" unique_id=1302772972]
 texture = ExtResource("6_hve3p")
 
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1824854387]
-position = Vector2(0, 72)
-collision_layer = 2
-collision_mask = 0
+[node name="Camera2D" type="Camera2D" parent="." unique_id=381153962]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1855430068]
-shape = SubResource("WorldBoundaryShape2D_yuy2b")
+[node name="CollisionWall" parent="Camera2D" unique_id=1172971186 instance=ExtResource("10_hve3p")]
+position = Vector2(-19, 0)

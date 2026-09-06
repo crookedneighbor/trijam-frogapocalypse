@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://bgiioj5ihr7uo"]
+
+[ext_resource type="Script" uid="uid://dbjvf30ouvfxm" path="res://level/collision_wall.gd" id="1_r5uoi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x5ryl"]
+size = Vector2(20, 179)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yuy2b"]
+size = Vector2(20, 180)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_yuy2b"]
+
+[node name="CollisionWall" type="Node2D" unique_id=1172971186]
+script = ExtResource("1_r5uoi")
+
+[node name="LeftWall" type="StaticBody2D" parent="." unique_id=1073346361]
+collision_layer = 2
+
+[node name="BugKiller" type="Area2D" parent="LeftWall" unique_id=104580743]
+position = Vector2(25, -1)
+collision_layer = 4
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftWall/BugKiller" unique_id=1466722266]
+position = Vector2(-183, 0.5)
+shape = SubResource("RectangleShape2D_x5ryl")
+debug_color = Color(0.9667409, 0, 0.48162973, 0.41960785)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftWall" unique_id=30912040]
+position = Vector2(-161, 0)
+shape = SubResource("RectangleShape2D_yuy2b")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1744996663]
+position = Vector2(0, 72)
+collision_layer = 2
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=336050367]
+shape = SubResource("WorldBoundaryShape2D_yuy2b")
+
+[connection signal="body_entered" from="LeftWall/BugKiller" to="." method="_on_bug_killer_body_entered"]
