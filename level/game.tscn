@@ -84,8 +84,9 @@ position = Vector2(-19, 0)
 [node name="Countdown" parent="." unique_id=1657283148 instance=ExtResource("11_agxqc")]
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1718776037]
+process_mode = 3
 stream = ExtResource("12_a43n5")
 autoplay = true
 
 [node name="Rocket" parent="." unique_id=1830096185 instance=ExtResource("13_vlpid")]
-position = Vector2(123, 65)
+position = Vector2(40000, 65)
