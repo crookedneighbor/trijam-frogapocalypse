@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://dpwla08bv0qtu"]
+
+[ext_resource type="Script" uid="uid://ciy4ibkiodh2" path="res://level/countdown.gd" id="1_pt1lv"]
+
+[sub_resource type="Gradient" id="Gradient_pt1lv"]
+offsets = PackedFloat32Array(0, 0.44879517)
+colors = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 0.63529414)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_x5ryl"]
+gradient = SubResource("Gradient_pt1lv")
+
+[node name="Countdown" type="CanvasLayer" unique_id=1657283148]
+script = ExtResource("1_pt1lv")
+
+[node name="Timer" type="Timer" parent="." unique_id=2047720455]
+wait_time = 180.0
+autostart = true
+
+[node name="TextureRect" type="TextureRect" parent="Timer" unique_id=1136597374]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -88.0
+offset_top = -32.0
+offset_bottom = 32.0
+grow_horizontal = 0
+texture = SubResource("GradientTexture2D_x5ryl")
+
+[node name="Label" type="RichTextLabel" parent="." unique_id=445879898]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -80.0
+offset_top = -8.0
+offset_right = -4.0
+offset_bottom = 32.0
+grow_horizontal = 0
+text = "3:00"
+horizontal_alignment = 2
+
+[connection signal="timeout" from="Timer" to="." method="_on_timeout"]

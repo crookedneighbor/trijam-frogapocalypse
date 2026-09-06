@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://cgpc8ggykyshu" path="res://assets/background/1.png" id="6_hve3p"]
 [ext_resource type="PackedScene" uid="uid://cvy107do3svxq" path="res://bugs/bug_spawner.tscn" id="7_j5wjh"]
 [ext_resource type="PackedScene" uid="uid://bgiioj5ihr7uo" path="res://level/collision_wall.tscn" id="10_hve3p"]
+[ext_resource type="PackedScene" uid="uid://dpwla08bv0qtu" path="res://level/countdown.tscn" id="11_agxqc"]
 
 [node name="Game" type="Node2D" unique_id=861868038]
 script = ExtResource("1_vef74")
@@ -77,3 +78,5 @@ texture = ExtResource("6_hve3p")
 
 [node name="CollisionWall" parent="Camera2D" unique_id=1172971186 instance=ExtResource("10_hve3p")]
 position = Vector2(-19, 0)
+
+[node name="Countdown" parent="." unique_id=1657283148 instance=ExtResource("11_agxqc")]
