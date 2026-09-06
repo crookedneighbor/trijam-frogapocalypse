@@ -24,8 +24,9 @@ func consume() -> void:
 	
 	audio_stream_player.pitch_scale = randf_range(.8, 1.2)
 	audio_stream_player.play()
+	
 	var tween = create_tween()
 	tween.tween_property(self, "modulate:a", 0, 0.1)
-	await tween.finished
+	await audio_stream_player.finished
 	
 	queue_free()

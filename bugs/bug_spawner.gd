@@ -1,10 +1,18 @@
 class_name BugSpawner extends Node2D
 
+# TODO how to adjust rarity
 const WORM = preload("uid://bpmlil3qivp1r")
+const GRASSHOPPER = preload("uid://ckmem5e47jrql")
 
-const MAX_BUGS_ON_SCREEN = 10
+var BUGS = []
+
+const MAX_BUGS_ON_SCREEN = 1
 
 var spawning := false
+
+func _ready() -> void:
+	BUGS.append(WORM)
+	BUGS.append(GRASSHOPPER)
 
 func _process(_delta: float) -> void:
 	if spawning or get_children().size() > MAX_BUGS_ON_SCREEN:
@@ -13,6 +21,7 @@ func _process(_delta: float) -> void:
 	spawning = true
 	await get_tree().create_timer(randf_range(1, 3)).timeout
 
-	var worm := WORM.instantiate()
-	add_child(worm)
+	# TODO how to type this
+	var SomeBug = BUGS.pick_random()
+	add_child(SomeBug.instantiate())
 	spawning = false

@@ -50,7 +50,7 @@ height = 8.0
 
 [node name="Worm" unique_id=364865907 instance=ExtResource("1_ig51g")]
 script = ExtResource("2_25i1c")
-kind = ""
+kind = "worm"
 
 [node name="BugSprite" parent="." index="0" unique_id=683026515]
 frame = 45

@@ -8,7 +8,6 @@
 collision_layer = 4
 collision_mask = 3
 script = ExtResource("1_ta6xp")
-kind = "worm"
 metadata/_custom_type_script = "uid://dvmvvg83bxw3o"
 
 [node name="BugSprite" parent="." unique_id=683026515 instance=ExtResource("2_25i1c")]
