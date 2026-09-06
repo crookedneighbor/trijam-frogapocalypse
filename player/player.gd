@@ -18,7 +18,7 @@ func _ready() -> void:
 
 func _physics_process(delta: float) -> void:
 	handle_gravity(delta)
-	handle_input(delta)
+	handle_input()
 	handle_movement()
 	handle_animations()
 
@@ -28,7 +28,7 @@ func handle_gravity(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 
-func handle_input(delta: float) -> void:
+func handle_input() -> void:
 	# Handle jump.
 	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
 		velocity.y = JUMP_VELOCITY

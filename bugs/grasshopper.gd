@@ -1,9 +1,9 @@
 class_name Grasshopper extends Bug
 
 const SPEED := 50.0
-const JUMPING_SPEED := 300.0
-const JUMP_VELOCITY_MIN := -200.0
-const JUMP_VELOCITY_MAX := -500.0
+const JUMPING_SPEED := 300
+const JUMP_VELOCITY_MIN := -200
+const JUMP_VELOCITY_MAX := -500
 
 var can_move := false
 
