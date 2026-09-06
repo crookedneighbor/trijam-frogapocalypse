@@ -5,6 +5,7 @@ class_name Bug extends CharacterBody2D
 @onready var audio_stream_player: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 var eaten_area: BugEatenArea
+@export var vertical_offset = 0
 
 signal was_eaten
 
