@@ -11,7 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://cvy107do3svxq" path="res://bugs/bug_spawner.tscn" id="7_j5wjh"]
 [ext_resource type="PackedScene" uid="uid://bgiioj5ihr7uo" path="res://level/collision_wall.tscn" id="10_hve3p"]
 [ext_resource type="PackedScene" uid="uid://dpwla08bv0qtu" path="res://level/countdown.tscn" id="11_agxqc"]
-[ext_resource type="AudioStream" uid="uid://dt6sv771yfpmw" path="res://assets/music/afrogalypse song.mp3" id="12_a43n5"]
+[ext_resource type="AudioStream" uid="uid://3momj0nq2gfa" path="res://assets/music/afrogalypse instrumental.mp3" id="12_a43n5"]
 
 [node name="Game" type="Node2D" unique_id=861868038]
 script = ExtResource("1_vef74")

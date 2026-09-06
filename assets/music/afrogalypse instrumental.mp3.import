@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://3momj0nq2gfa"
+path="res://.godot/imported/afrogalypse instrumental.mp3-d0a27a6d32a22403a17743b1bae19978.mp3str"
+
+[deps]
+
+source_file="res://assets/music/afrogalypse instrumental.mp3"
+dest_files=["res://.godot/imported/afrogalypse instrumental.mp3-d0a27a6d32a22403a17743b1bae19978.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
