@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://jblv6q25w5sr"]
 
 [ext_resource type="PackedScene" uid="uid://b1y3qc7uxkrnv" path="res://bugs/bug.tscn" id="1_o7t2y"]
-[ext_resource type="Script" uid="uid://ch7lqn5gqatd3" path="res://bugs/dragonfly.gd" id="2_cv6y8"]
+[ext_resource type="Script" uid="uid://b7ki5uq3xkibq" path="res://bugs/firefly.gd" id="2_o7t2y"]
 [ext_resource type="AudioStream" uid="uid://crhtww5ykjtnm" path="res://assets/sfx/InsectVoiceChirp_BU01.400.wav" id="3_o7t2y"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ftc8b"]
@@ -12,24 +12,9 @@ radius = 9.0
 height = 34.0
 
 [sub_resource type="Animation" id="Animation_ftc8b"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("BugSprite:frame")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [18]
-}
-
-[sub_resource type="Animation" id="Animation_0cfm5"]
 resource_name = "fly"
-length = 0.2
-loop_mode = 2
+length = 1.2
+loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -37,25 +22,22 @@ tracks/0/path = NodePath("BugSprite:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.2),
+"times": PackedFloat32Array(0, 1.2),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [18, 19]
+"values": [99, 104]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_4juq0"]
 _data = {
-&"RESET": SubResource("Animation_ftc8b"),
-&"fly": SubResource("Animation_0cfm5")
+&"fly": SubResource("Animation_ftc8b")
 }
 
-[node name="Dragonfly" unique_id=364865907 instance=ExtResource("1_o7t2y")]
-script = ExtResource("2_cv6y8")
-kind = "dragonfly"
-vertical_offset = -100
+[node name="Firefly" unique_id=364865907 instance=ExtResource("1_o7t2y")]
+script = ExtResource("2_o7t2y")
 
 [node name="BugSprite" parent="." index="0" unique_id=683026515]
-frame = 18
+frame = 99
 
 [node name="CollisionShape" parent="." index="1" unique_id=701574994]
 position = Vector2(0, -6)

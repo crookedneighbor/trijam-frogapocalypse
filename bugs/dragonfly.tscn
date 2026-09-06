@@ -12,7 +12,7 @@ radius = 9.0
 height = 34.0
 
 [sub_resource type="Animation" id="Animation_ftc8b"]
-length = 1.2
+length = 0.19999999999999998
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -21,14 +21,31 @@ tracks/0/path = NodePath("BugSprite:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0.0009999999, 1.2),
+"times": PackedFloat32Array(0.0009999999),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [18]
+}
+
+[sub_resource type="Animation" id="Animation_4juq0"]
+resource_name = "fly_1"
+length = 0.19999999999999998
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BugSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [99, 104]
+"values": [27, 28]
 }
 
 [sub_resource type="Animation" id="Animation_0cfm5"]
-resource_name = "fly"
+resource_name = "fly_2"
 length = 0.19999999999999998
 loop_mode = 2
 tracks/0/type = "value"
@@ -44,31 +61,55 @@ tracks/0/keys = {
 "values": [18, 19]
 }
 
+[sub_resource type="Animation" id="Animation_l5f14"]
+resource_name = "fly_3"
+length = 0.19999999999999998
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BugSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [36, 37]
+}
+
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_4juq0"]
 _data = {
 &"RESET": SubResource("Animation_ftc8b"),
-&"fly": SubResource("Animation_0cfm5")
+&"fly_1": SubResource("Animation_4juq0"),
+&"fly_2": SubResource("Animation_0cfm5"),
+&"fly_3": SubResource("Animation_l5f14")
 }
 
-[node name="Firefly" unique_id=364865907 instance=ExtResource("1_njt64")]
+[node name="Dragonfly" unique_id=364865907 instance=ExtResource("1_njt64")]
 script = ExtResource("2_0cfm5")
 kind = "dragonfly"
 vertical_offset = -100
 
 [node name="BugSprite" parent="." index="0" unique_id=683026515]
-frame = 104
+frame = 18
 
 [node name="CollisionShape" parent="." index="1" unique_id=701574994]
+visible = false
 position = Vector2(0, -6)
 shape = SubResource("RectangleShape2D_ftc8b")
 
-[node name="EatenShape" parent="BugEatenArea" parent_id_path=PackedInt32Array(972333873) index="0" unique_id=37769172]
+[node name="BugEatenArea" parent="." index="2" unique_id=972333873]
+visible = false
+
+[node name="EatenShape" parent="BugEatenArea" index="0" unique_id=37769172]
 position = Vector2(0, -9)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_0cfm5")
 
 [node name="AudioStreamPlayer2D" parent="." index="3" unique_id=1774232390]
 stream = ExtResource("2_ftc8b")
+volume_db = -10.805
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." index="4" unique_id=54552108]
 libraries/ = SubResource("AnimationLibrary_4juq0")
