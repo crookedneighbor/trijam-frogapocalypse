@@ -23,7 +23,7 @@ func _physics_process(delta: float) -> void:
 func prepare_to_move() -> void:
 	can_move = false
 		
-	await get_tree().create_timer(randf_range(1, 2.5)).timeout
+	await get_tree().create_timer(randf_range(.1, 1.5)).timeout
 	velocity.y = JUMP_VELOCITY
 	prepare_to_move()
 	can_move = true
