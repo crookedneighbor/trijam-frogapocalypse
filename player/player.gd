@@ -2,6 +2,7 @@ class_name Player extends CharacterBody2D
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var sprite: Sprite2D = $Sprite2D
+@onready var audio_stream_player: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 enum STATE { IDLE, WALK }
 
@@ -52,3 +53,7 @@ func handle_animations() -> void:
 		animation_player.play("move")
 	elif state == STATE.IDLE:
 		animation_player.play("idle")
+
+func play_hop_sound() -> void:
+	audio_stream_player.pitch_scale = randf_range(.9, 1.1)
+	audio_stream_player.play()
