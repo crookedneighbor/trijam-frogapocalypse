@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Frogapocalypse Game Jam"
-run/main_scene="uid://b2k7oalfy3ats"
+run/main_scene="uid://b2m5g7eeeurf3"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
