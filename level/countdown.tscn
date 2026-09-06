@@ -12,29 +12,31 @@ gradient = SubResource("Gradient_pt1lv")
 [node name="Countdown" type="CanvasLayer" unique_id=1657283148]
 script = ExtResource("1_pt1lv")
 
-[node name="Timer" type="Timer" parent="." unique_id=2047720455]
-wait_time = 180.0
-autostart = true
-
-[node name="TextureRect" type="TextureRect" parent="Timer" unique_id=1136597374]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1136597374]
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -88.0
-offset_top = -32.0
-offset_bottom = 32.0
+offset_left = -56.0
+offset_top = -48.0
+offset_right = 8.0
+offset_bottom = 16.0
 grow_horizontal = 0
 texture = SubResource("GradientTexture2D_x5ryl")
+
+[node name="Timer" type="Timer" parent="." unique_id=2047720455]
+wait_time = 180.0
+autostart = true
 
 [node name="Label" type="RichTextLabel" parent="." unique_id=445879898]
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
 offset_left = -80.0
-offset_top = -8.0
+offset_top = 3.0
 offset_right = -4.0
-offset_bottom = 32.0
+offset_bottom = 43.0
 grow_horizontal = 0
+theme_override_font_sizes/normal_font_size = 8
 text = "3:00"
 horizontal_alignment = 2
 
