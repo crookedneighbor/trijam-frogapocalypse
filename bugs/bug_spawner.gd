@@ -5,6 +5,7 @@ const WORM = preload("uid://bpmlil3qivp1r")
 const GRASSHOPPER = preload("uid://ckmem5e47jrql")
 const LADYBUG = preload("uid://cqgmd0ckm0ree")
 const DRAGONFLY = preload("uid://cdom6ufsvqot")
+const FIREFLY = preload("uid://jblv6q25w5sr")
 
 var BUGS = []
 
@@ -17,6 +18,7 @@ func _ready() -> void:
 	BUGS.append(GRASSHOPPER)
 	BUGS.append(LADYBUG)
 	BUGS.append(DRAGONFLY)
+	BUGS.append(FIREFLY)
 
 func _process(_delta: float) -> void:
 	if spawning or get_children().size() > MAX_BUGS_ON_SCREEN:
