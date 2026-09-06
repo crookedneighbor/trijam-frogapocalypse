@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://b1sanrv3ncadc"]
+
+[ext_resource type="Script" uid="uid://bnc887jatikrc" path="res://level/ending.gd" id="1_xpvqc"]
+[ext_resource type="FontFile" uid="uid://bs5drulrfc4u5" path="res://assets/fonts/Not Jam Pixel 5/NotJamPixel5.ttf" id="2_qwt3v"]
+
+[node name="Ending" type="CanvasLayer" unique_id=1895102532]
+script = ExtResource("1_xpvqc")
+
+[node name="Explantory Text" type="RichTextLabel" parent="." unique_id=1046012233]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -60.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "The game is over."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Press Any" type="RichTextLabel" parent="." unique_id=1807466116]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 124.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = ExtResource("2_qwt3v")
+theme_override_font_sizes/normal_font_size = 10
+text = "Press anything to start"
+horizontal_alignment = 1
+vertical_alignment = 1
