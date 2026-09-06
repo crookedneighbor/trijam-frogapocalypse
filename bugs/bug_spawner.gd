@@ -3,6 +3,7 @@ class_name BugSpawner extends Node2D
 # TODO how to adjust rarity
 const WORM = preload("uid://bpmlil3qivp1r")
 const GRASSHOPPER = preload("uid://ckmem5e47jrql")
+const LADYBUG = preload("uid://cqgmd0ckm0ree")
 
 var BUGS = []
 
@@ -13,6 +14,7 @@ var spawning := false
 func _ready() -> void:
 	BUGS.append(WORM)
 	BUGS.append(GRASSHOPPER)
+	BUGS.append(LADYBUG)
 
 func _process(_delta: float) -> void:
 	if spawning or get_children().size() > MAX_BUGS_ON_SCREEN:

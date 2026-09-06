@@ -1,5 +1,73 @@
 [gd_scene format=3 uid="uid://cqgmd0ckm0ree"]
 
 [ext_resource type="PackedScene" uid="uid://b1y3qc7uxkrnv" path="res://bugs/bug.tscn" id="1_q226m"]
+[ext_resource type="Script" uid="uid://b0fybnkt3eusn" path="res://bugs/ladybug.gd" id="2_flrh3"]
+[ext_resource type="AudioStream" uid="uid://c1noecs061bx4" path="res://assets/sfx/InsectVocalization_SFXB.290.wav" id="3_imk3v"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q226m"]
+size = Vector2(23, 4)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_flrh3"]
+radius = 15.0
+
+[sub_resource type="Animation" id="Animation_flrh3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BugSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [63]
+}
+
+[sub_resource type="Animation" id="Animation_imk3v"]
+resource_name = "walk"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BugSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [65, 70]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_q41dr"]
+_data = {
+&"RESET": SubResource("Animation_flrh3"),
+&"walk": SubResource("Animation_imk3v")
+}
 
 [node name="Ladybug" unique_id=364865907 instance=ExtResource("1_q226m")]
+script = ExtResource("2_flrh3")
+
+[node name="BugSprite" parent="." index="0" unique_id=683026515]
+frame = 63
+
+[node name="CollisionShape" parent="." index="1" unique_id=701574994]
+visible = false
+position = Vector2(-0.5, -2)
+shape = SubResource("RectangleShape2D_q226m")
+
+[node name="BugEatenArea" parent="." index="2" unique_id=972333873]
+visible = false
+
+[node name="EatenShape" parent="BugEatenArea" index="0" unique_id=37769172]
+position = Vector2(-1, -6)
+shape = SubResource("CircleShape2D_flrh3")
+
+[node name="AudioStreamPlayer2D" parent="." index="3" unique_id=1774232390]
+stream = ExtResource("3_imk3v")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." index="4" unique_id=1531149845]
+libraries/ = SubResource("AnimationLibrary_q41dr")
+autoplay = &"walk"

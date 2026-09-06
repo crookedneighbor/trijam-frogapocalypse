@@ -14,7 +14,6 @@
 script = ExtResource("1_vef74")
 
 [node name="ParallaxBackground" parent="." unique_id=807254135 instance=ExtResource("2_famlx")]
-position = Vector2(160, 90)
 
 [node name="Player" parent="." unique_id=1409754100 instance=ExtResource("6_eow3j")]
 
