@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://bgiioj5ihr7uo" path="res://level/collision_wall.tscn" id="10_hve3p"]
 [ext_resource type="PackedScene" uid="uid://dpwla08bv0qtu" path="res://level/countdown.tscn" id="11_agxqc"]
 [ext_resource type="AudioStream" uid="uid://3momj0nq2gfa" path="res://assets/music/afrogalypse instrumental.mp3" id="12_a43n5"]
+[ext_resource type="PackedScene" uid="uid://d0l6aa6l2jvt1" path="res://rocket/rocket.tscn" id="13_vlpid"]
 
 [node name="Game" type="Node2D" unique_id=861868038]
 script = ExtResource("1_vef74")
@@ -85,3 +86,6 @@ position = Vector2(-19, 0)
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1718776037]
 stream = ExtResource("12_a43n5")
 autoplay = true
+
+[node name="Rocket" parent="." unique_id=1830096185 instance=ExtResource("13_vlpid")]
+position = Vector2(123, 65)
