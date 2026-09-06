@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://qesr3xskisjy"]
+
+[ext_resource type="Texture2D" uid="uid://dxpi3y777fwmu" path="res://assets/background/6.png" id="1_kux42"]
+[ext_resource type="Texture2D" uid="uid://ciktr4bpbegcq" path="res://assets/background/5.png" id="2_cigge"]
+[ext_resource type="Texture2D" uid="uid://b6bl2nm37onxp" path="res://assets/background/4.png" id="3_hqcpl"]
+[ext_resource type="Texture2D" uid="uid://ddlrcd1wged1a" path="res://assets/background/3.png" id="4_6vc0b"]
+[ext_resource type="Texture2D" uid="uid://cbrqs0ke6752a" path="res://assets/background/2.png" id="5_aloi3"]
+
+[node name="ParallaxBackground" type="Node2D" unique_id=807254135]
+position = Vector2(160, 90)
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1823337031]
+scroll_scale = Vector2(0.1, 0)
+repeat_size = Vector2(384, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=564558448]
+texture = ExtResource("1_kux42")
+
+[node name="Parallax2D2" type="Parallax2D" parent="." unique_id=685760868]
+scroll_scale = Vector2(0.2, 0)
+repeat_size = Vector2(384, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D2" unique_id=418794235]
+texture = ExtResource("2_cigge")
+
+[node name="Parallax2D3" type="Parallax2D" parent="." unique_id=1189326165]
+scroll_scale = Vector2(0.3, 0)
+repeat_size = Vector2(384, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D3" unique_id=114101358]
+texture = ExtResource("3_hqcpl")
+
+[node name="Parallax2D4" type="Parallax2D" parent="." unique_id=1695065985]
+scroll_scale = Vector2(0.4, 0)
+repeat_size = Vector2(384, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D4" unique_id=620689704]
+texture = ExtResource("4_6vc0b")
+
+[node name="Parallax2D5" type="Parallax2D" parent="." unique_id=968969461]
+scroll_scale = Vector2(0.5, 0)
+repeat_size = Vector2(384, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D5" unique_id=846046177]
+texture = ExtResource("5_aloi3")
