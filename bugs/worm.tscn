@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://b1y3qc7uxkrnv" path="res://bugs/bug.tscn" id="1_ig51g"]
 [ext_resource type="Script" uid="uid://dt234bcqgvxuh" path="res://bugs/worm.gd" id="2_25i1c"]
+[ext_resource type="AudioStream" uid="uid://te62dwnjho6m" path="res://assets/sfx/EX_SW_perc_hydrophone_spectral_compress.wav" id="3_5x33b"]
 
 [sub_resource type="Animation" id="Animation_25i1c"]
 length = 0.001
@@ -63,3 +64,6 @@ shape = SubResource("RectangleShape2D_jljga")
 
 [node name="EatenShape" parent="BugEatenArea" parent_id_path=PackedInt32Array(972333873) index="0" unique_id=37769172]
 shape = SubResource("CapsuleShape2D_257bg")
+
+[node name="AudioStreamPlayer2D" parent="." index="4" unique_id=1774232390]
+stream = ExtResource("3_5x33b")

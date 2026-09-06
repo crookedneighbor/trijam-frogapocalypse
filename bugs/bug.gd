@@ -2,7 +2,7 @@ class_name Bug extends CharacterBody2D
 
 @export var kind: String
 
-@onready var sprite: Sprite2D = $BugSprite
+@onready var audio_stream_player: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 var eaten_area: BugEatenArea
 
@@ -21,4 +21,11 @@ func _ready() -> void:
 func consume() -> void:
 	eaten_area.eaten.disconnect(consume)
 	was_eaten.emit(self)
+	
+	audio_stream_player.pitch_scale = randf_range(.8, 1.2)
+	audio_stream_player.play()
+	var tween = create_tween()
+	tween.tween_property(self, "modulate:a", 0, 0.1)
+	await tween.finished
+	
 	queue_free()

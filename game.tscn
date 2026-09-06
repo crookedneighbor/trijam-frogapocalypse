@@ -62,6 +62,7 @@ texture = ExtResource("5_vef74")
 [node name="BugSpawner" parent="." unique_id=532381487 instance=ExtResource("7_j5wjh")]
 
 [node name="ParallaxForeground" type="Node2D" parent="." unique_id=174876151]
+z_index = 2
 position = Vector2(160, 90)
 
 [node name="Parallax2D6" type="Parallax2D" parent="ParallaxForeground" unique_id=2005149667]

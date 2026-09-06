@@ -1,5 +1,7 @@
 class_name Worm extends Bug
 
+@onready var sprite: Sprite2D = $BugSprite
+
 var speed: float
 
 func _ready() -> void:
